@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Lady Love ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Screen 1 -->
+    <div id="screen1" class="screen active">
+        <h1>💜 A Small Relationship Experiment 💜</h1>
+        <p>
+            Before we create new memories,
+            let's revisit a few old ones ❤️
+        </p>
+
+        <button onclick="nextScreen(2)">
+            Start ❤️
+        </button>
+    </div>
+
+    <!-- Q1 -->
+    <div id="screen2" class="screen">
+        <h2>What's your favorite memory of us?</h2>
+
+        <button onclick="saveQ1('👀 Those BTW conversations')">
+            👀 Those BTW conversations
+        </button>
+
+        <button onclick="saveQ1('😘 Our first kiss')">
+            😘 Our first kiss
+        </button>
+
+        <button onclick="saveQ1('🤗 A random day together')">
+            🤗 A random day together
+        </button>
+
+        <button onclick="saveQ1('💜 I cannot pick just one')">
+            💜 I can't pick just one
+        </button>
+    </div>
+
+    <!-- Q2 -->
+    <div id="screen3" class="screen">
+        <h2>What's one thing we've gotten better at over these 2 years?</h2>
+
+       <button onclick="saveQ2('💬 Communication')">
+    💬 Communication
+</button>
+
+<button onclick="saveQ2('🤝 Trust')">
+    🤝 Trust
+</button>
+
+<button onclick="saveQ2('🫂 Understanding each other')">
+    🫂 Understanding each other
+</button>
+
+<button onclick="saveQ2('📸 Making memories')">
+    📸 Making memories
+</button>
+    </div>
+
+    <!-- Q3 -->
+    <div id="screen4" class="screen">
+        <h2>If you could relive one day with me, which would it be?</h2>
+
+        <textarea id="memoryBox"
+            placeholder="Write anything you want ❤️"></textarea>
+
+        <button onclick="saveQ3()">
+            Continue ❤️
+        </button>
+    </div>
+
+    <!-- Transition -->
+    <div id="screen5" class="screen">
+        <h2>❤️ Memory Analysis Complete ❤️</h2>
+
+        <p>
+            Now let's see what kind of memories
+            we should create next...
+        </p>
+
+        <button onclick="nextScreen(6)">
+            Continue ✨
+        </button>
+    </div>
+
+    <!-- Q4 -->
+    <div id="screen6" class="screen">
+        <h2>What kind of day makes you happiest?</h2>
+
+        <button onclick="saveQ4('🌄 Peaceful and scenic')">
+            🌄 Peaceful and scenic
+        </button>
+
+        <button onclick="saveQ4('🎢 Fun and adventurous')">
+            🎢 Fun and adventurous
+        </button>
+
+        <button onclick="saveQ4('🎨 Creative and unique')">
+            🎨 Creative and unique
+        </button>
+
+        <button onclick="saveQ4('🎭 Relaxed and entertaining')">
+            🎭 Relaxed and entertaining
+        </button>
+    </div>
+
+    <!-- Q5 -->
+    <div id="screen7" class="screen">
+        <h2>What would make the day memorable?</h2>
+
+        <button onclick="saveQ5('🗣️ Long conversations')">
+            🗣️ Long conversations
+        </button>
+
+        <button onclick="saveQ5('🌅 Beautiful views')">
+            🌅 Beautiful views
+        </button>
+
+        <button onclick="saveQ5('✨ Trying something new together')">
+            ✨ Trying something new together
+        </button>
+
+        <button onclick="saveQ5('📸 Lots of photos')">
+            📸 Lots of photos
+        </button>
+    </div>
+
+    <!-- Loading -->
+    <div id="screen8" class="screen">
+        <h2>Analyzing 2 years of relationship data... ❤️</h2>
+
+        <div class="loader"></div>
+
+        <button onclick="nextScreen(9)">
+            View Results ❤️
+        </button>
+    </div>
+
+    <!-- Final Reveal -->
+    <div id="screen9" class="screen">
+
+        <h2>❤️ Relationship Report ❤️</h2>
+
+        <p>
+            After carefully reviewing:
+        </p>
+
+        <p>
+            2 years ❤️<br>
+            24 months ❤️<br>
+            730+ days ❤️<br>
+            Countless memories ❤️
+        </p>
+
+        <p>
+            The results are clear...
+        </p>
+
+        <p class="quote">
+            My favorite place has never been a destination.
+            <br><br>
+            It's always been wherever you are ❤️
+        </p>
+
+        <p>
+            Lady Love,
+            <br><br>
+            I'd like to invite you to a surprise anniversary adventure ❤️
+        </p>
+
+        <button onclick="nextScreen(10)">
+            Accept Invitation ❤️
+        </button>
+
+    </div>
+
+    <!-- Invitation -->
+    <div id="screen10" class="screen">
+
+        <h1>🎉 Invitation Accepted 🎉</h1>
+
+        <p>
+            ✔ Keep the weekend free<br>
+            ✔ Wear comfortable clothes<br>
+            ✔ Bring your smile<br>
+            ✔ Trust your planner
+        </p>
+
+        <h2>Destination: Classified 🤫</h2>
+
+        <p>
+            Happy 2 Years ❤️
+        </p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
